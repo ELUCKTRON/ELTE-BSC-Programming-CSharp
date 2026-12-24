@@ -6,7 +6,11 @@
 A *pattern of algorithm* (PoA) is a ready-made, proven solution of a typical task: an abstract specification plus an abstract algorithm. Reusing it makes new programs faster to write and less error-prone.
 
 > **Method (using a PoA).**
-> 1) Specify the concrete task. 2) Recognise the pattern from the specification. 3) Map the task's names onto the pattern's parameters. 4) Substitute them into the pattern's algorithm. 5) Optionally speed it up with program transformations.
+> 1. Specify the concrete task.
+> 2. Recognise the pattern from the specification.
+> 3. Map the task's names onto the pattern's parameters.
+> 4. Substitute them into the pattern's algorithm.
+> 5. Optionally speed it up with program transformations.
 
 Patterns are grouped by shape: sequence to one value (this lecture), sequence to sequence, sequence to several sequences, several sequences to one sequence.
 

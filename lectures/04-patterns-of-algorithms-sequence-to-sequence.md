@@ -36,7 +36,7 @@ It is the counting pattern with a store added. Collecting indices is more genera
 
 > **Example.** Days with noon temperature above 0: $A(x) = x > 0$, $Y \to NF$. For $T = (-2, 3, 0, 5)$ we get $cnt = 2$, $NF = (2, 4)$.
 
-> **Pitfall.** $Y$ must be allocated large enough for the worst case ($length(X)$), but only its first $cnt$ cells are meaningful.
+> **Pitfall.** $Y$ must be allocated large enough for the worst case ($`length(X)`$), but only its first $cnt$ cells are meaningful.
 
 ### In-place version
 If $X$ itself may be overwritten, write each selected element to position `cnt` of $X$. Since $cnt \le i$, we only overwrite cells we have already read.

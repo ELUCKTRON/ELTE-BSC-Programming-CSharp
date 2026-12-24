@@ -20,7 +20,7 @@
 
 ## Building new patterns from old ones
 Patterns can be viewed as functions on a sequence. Two general constructions:
-- **Construction by copy:** any pattern can be run on $f(X[i])$ instead of $X[i]$ (e.g. $\sum f(X[i])$).
+- **Construction by copy:** any pattern can be run on $f(X[i])$ instead of $X[i]$ (e.g. $`\sum f(X[i])`$).
 - **Reversed copy:** with $p(i) = length(X) - i + 1$ a pattern runs backwards; "search" then finds the *last* element with $A$, by letting $j$ go from $length(X)$ down to 1.
 
 The usual recipe: first write the two patterns one after the other (obviously correct), then fuse them with the transformations above.
